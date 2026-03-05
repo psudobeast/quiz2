@@ -1,0 +1,32 @@
+﻿<?xml version="1.0" encoding="utf-8" ?>
+<ContentPage xmlns="http://schemas.microsoft.com/dotnet/2021/maui"
+             xmlns:x="http://schemas.microsoft.com/winfx/2009/xaml"
+             x:Class="fllaxlayout.MainPage">
+
+    <FlexLayout    Direction="Row"
+    Wrap="Wrap"
+    JustifyContent="Center"
+    AlignItems="Start"
+    AlignContent="Start"
+    BackgroundColor="LightGray"
+    Padding="10" >
+
+
+
+        <Label Text="1" BackgroundColor= "Aqua" WidthRequest="100" HeightRequest="100" Margin="5" FontSize="Large"/>
+        <Label Text="2" BackgroundColor= "red" WidthRequest="100" HeightRequest="100" Margin="5" FontSize="Large"/>
+
+        <Label Text="3" BackgroundColor= "PeachPuff" WidthRequest="100" HeightRequest="100" Margin="5" FontSize="Large" FontAttributes="Bold"/>
+        <Label Text="4" BackgroundColor= "DarkMagenta" WidthRequest="100" HeightRequest="100" Margin="5" FontSize="Large"  FontAttributes="Bold"/>
+        <Label Text="5" BackgroundColor= "BurlyWood" WidthRequest="100" HeightRequest="100" Margin="5" FontSize="Large"  FontAttributes="Bold"/>
+        <Label Text="6" BackgroundColor= "NavajoWhite" WidthRequest="100" HeightRequest="100" Margin="5" FontSize="Large"  FontAttributes="Bold"/>
+        <Label Text="7" BackgroundColor= "DarkBlue" WidthRequest="100" HeightRequest="100" Margin="5" FontSize="Large" FontAttributes="Bold"/>
+        <Label Text="8" BackgroundColor= "Lavender" WidthRequest="100" HeightRequest="100" Margin="5" FontSize="Large"  FontAttributes="Bold"/>
+        <Label Text="9" BackgroundColor= "Khaki" WidthRequest="100" HeightRequest="100" Margin="5" FontSize="Large" FontAttributes="Bold"/>
+        <Label Text="0" BackgroundColor= "Violet" WidthRequest="100" HeightRequest="100" Margin="5" FontSize="Large"  FontAttributes="Bold"/>
+
+
+    </FlexLayout>
+   
+
+</ContentPage>
